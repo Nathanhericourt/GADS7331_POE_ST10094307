@@ -1,0 +1,68 @@
+Setup.md
+Local LLM Puzzle Hint System – Technical Setup Guide
+Unity Version
+This prototype was developed using Unity 6 with the Universal 3D Core template. The project was designed around a small scale local AI integration system rather than a full game.
+
+Software Used
+Unity 6
+Visual Studio Code
+Ollama
+Phi3:mini model
+TextMeshPro
+GitHub Desktop
+
+Hardware Used
+The prototype was tested on a laptop using:
+Intel CPU
+16GB RAM
+Windows 11
+A dedicated GPU is not required for this prototype because the selected model is lightweight enough to run on CPU.
+
+Installing Ollama
+1.	Download Ollama from the official website.
+2.	Run the installer.
+3.	Open Command Prompt.
+4.	Verify installation using:
+
+Installing the Local Model
+The project uses phi3:mini because it provides better response quality than TinyLlama while still being lightweight.
+
+Install the model using:
+Ollama run phi3:mini
+The model will automatically download the first time.
+
+Running the Local Model
+Before launching the Unity scene, the Ollama model must be running.
+Open terminal and run:
+Ollama run phi3:mini
+The terminal must remain open while the Unity prototype is running.
+
+Unity Setup
+1.Create a new Unity 3D Core project.
+2.Create the room environment using cubes and planes.
+3.Add player capsule with Rigidbody.
+4.Add player movement script.
+5.Create pressure plates and puzzle cubes.
+6.Create dialogue UI using TextMeshPro.
+7.Create trigger zone for AI interaction.
+8.Create OllamaManager script.
+9.Connect UI references inside Inspector.
+
+Input Settings
+Unity’s active input handling was set to:
+Both
+This was required because the movement system uses the older Input.GetAxis system.
+
+Running the Prototype
+1.	Start Ollama locally.
+2.	Open Unity project.
+3.	Press Play.
+4.	Move using WASD.
+5.	Enter the hint trigger zone.
+6.	The AI-generated hint should appear on screen.
+
+Dependencies
+Ollama installed locally
+Phi3:mini model downloaded
+Unity TextMeshPro package
+Internet connection only required during initial model download

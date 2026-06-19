@@ -1,0 +1,51 @@
+Prompts-used.md
+Prompt 1 – Initial Basic Prompt
+Give the player a puzzle hint.
+Result
+The response quality was inconsistent and lacked atmosphere.
+Problems
+Too generic,
+Weak tone,
+Sometimes revealed solutions directly.
+
+Prompt 2 – Improved Context Prompt
+You are an AI guide helping the player solve a puzzle involving moving cubes onto pressure plates.
+Result
+The model generated more useful hints.
+Improvements
+Better context,
+More relevant responses.
+Problems
+Responses still felt generic.
+
+Prompt 3 – Final Prompt
+You are a mysterious AI guide helping the player solve a puzzle in a dark fantasy room. The player must place heavy cubes onto pressure plates to open a locked door. Give a short atmospheric hint without directly revealing the solution. Maximum 2 sentences.
+Result
+This produced the best output.
+Improvements
+Stronger atmosphere,
+Better narrative tone,
+Shorter responses,
+Less direct solutions.
+
+Prompt 4 - Extra Final Prompt
+You are an eerie AI guide trapped inside a puzzle cave. The player is trying to open a locked purple wooden door. The room contains heavy lava stone cubes and wooden pressure plates. Give ONE short mysterious hint that nudges the player toward the solution without directly explaining it. Maximum 15 words.
+This also produced great outputs.
+Improvements
+Stronger atmosphere,
+Good narrative tone,
+Slightly shorter responses,
+Less direct solutions.
+
+Failed Prompt Example
+Explain exactly how to solve the puzzle.
+Reason For Failure
+This removed challenge from gameplay and made the AI system less interactive.
+
+Prompt Engineering Notes
+The project used:
+Role prompting,
+Contextual prompting,
+Output length restriction,
+And tone specification.
+These techniques improved response consistency and immersion.

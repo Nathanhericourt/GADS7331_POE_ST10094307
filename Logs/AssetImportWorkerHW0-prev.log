@@ -1,0 +1,1259 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.5/staging' branch; Version is '6000.5.0f1 (88b47c5e7076) revision 8959100'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Nathan Hericourt" at "2026-06-19T10:31:48.3740755Z"
+OS: 'Windows 11  (10.0.26200) CoreSingleLanguage' Language: 'en' Physical Memory: 16227 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-06-19T10:31:48Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW0
+-projectPath
+C:/Users/Nathan Hericourt/Desktop/Semester 1/GADS7331/GASD7331_POE_ST10094307/GADS7331_Part2_ST10094307_Final/GADS7331_Part2_ST10094307/GADS7331_Part2_ST10094307
+-logFile
+Logs/AssetImportWorkerHW0.log
+-srvPort
+63335
+-parentPid
+19704
+-analyticsCloudUserId
+anonymous
+-analyticsLocalProjectId
+00d8ad94b367f1b4b9a34d251f492b19
+-licensingIpc
+LicenseClient-Nathan Hericourt
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+5
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/Nathan Hericourt/Desktop/Semester 1/GADS7331/GASD7331_POE_ST10094307/GADS7331_Part2_ST10094307_Final/GADS7331_Part2_ST10094307/GADS7331_Part2_ST10094307
+C:/Users/Nathan Hericourt/Desktop/Semester 1/GADS7331/GASD7331_POE_ST10094307/GADS7331_Part2_ST10094307_Final/GADS7331_Part2_ST10094307/GADS7331_Part2_ST10094307
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=0"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [7020]  Target information:
+
+Player connection [7020]  * "[IP] 192.168.68.104 [Port] 0 [Flags] 2 [Guid] 3059874248 [EditorId] 3059874248 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-6FAMFU8) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [7020] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [7020] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 4.89 ms, found 4 plugins.
+Initialize engine version: 6000.5.0f1 (88b47c5e7076)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Nathan Hericourt/Desktop/Semester 1/GADS7331/GASD7331_POE_ST10094307/GADS7331_Part2_ST10094307_Final/GADS7331_Part2_ST10094307/GADS7331_Part2_ST10094307/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        NVIDIA GeForce GTX 1650 (ID=0x1f91)
+    Vendor:          NVIDIA
+    VRAM:            3935 MB
+    App VRAM Budget: 3344 MB
+    Driver:          32.0.16.1047
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56352
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003008 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.515 seconds
+Domain Reload Profiling: 1285ms
+	BeginReloadAssembly (193ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (23ms)
+	initialDomainReloadingComplete (92ms)
+	LoadAllAssembliesAndSetupDomain (452ms)
+		LoadAssemblies (185ms)
+		AnalyzeDomain (340ms)
+			TypeCache.Refresh (339ms)
+				TypeCache.ScanAssembly (317ms)
+	FinalizeReload (518ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (145ms)
+			ProcessInitializeOnLoadAttributes (127ms)
+			ProcessInitializeOnLoadMethodAttributes (149ms)
+Initializing Unity extensions:
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-Nathan Hericourt"
+[Licensing::IpcConnector] LicenseClient-Nathan Hericourt channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Nathan Hericourt-6000.5.0" at "2026-06-19T10:31:51.4482433Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 20156, path: "C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              a65da4e6fb7b4824911a5e7e72a16bd4
+  Correlation Id:          1b2dc1504460ef387ee410c7446c9a30
+  External correlation Id: 3445462707053558022
+  Machine Id:              brEK2FgyMpJ6Lr9zbm6FqSg+EBc=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Nathan Hericourt-6000.5.0" (connect: 0.00s, validation: 0.00s, handshake: 0.01s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Nathan Hericourt-6000.5.0-notifications" at "2026-06-19T10:31:51.4635379Z"
+[Licensing::Module] Licensing Background thread has ended after 3.09s
+[Licensing::Module] Licensing is initialized (took 0.49s).
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-GTQJ-GEUK-DTJ8-Y8UD-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 11270105338318-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\Nathan Hericourt\Desktop\Semester 1\GADS7331\GASD7331_POE_ST10094307\GADS7331_Part2_ST10094307_Final\GADS7331_Part2_ST10094307\GADS7331_Part2_ST10094307\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\TextMateSharp\TextMateSharpPlastic.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+
+Refreshing native plugins compatible for Editor in 2.33 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 2.45 ms, found 4 plugins.
+System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\Nathan Hericourt\Desktop\Semester 1\GADS7331\GASD7331_POE_ST10094307\GADS7331_Part2_ST10094307_Final\GADS7331_Part2_ST10094307\GADS7331_Part2_ST10094307\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\localization\plastic-gui.en.txt"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
+  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
+  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\ToolbarController.cs:441 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\UVCSToolbar.cs:12 
+   --- End of inner exception stack trace ---
+  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.884 seconds
+Domain Reload Profiling: 2080ms
+	BeginReloadAssembly (322ms)
+		DisableScriptedObjects (15ms)
+		CreateAndSetChildDomain (50ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (87ms)
+	LoadAllAssembliesAndSetupDomain (751ms)
+		LoadAssemblies (314ms)
+		AnalyzeDomain (444ms)
+			TypeCache.Refresh (235ms)
+				TypeCache.ScanAssembly (216ms)
+			BuildScriptInfoCaches (197ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (885ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (120ms)
+			ProcessInitializeOnLoadAttributes (300ms)
+			ProcessInitializeOnLoadMethodAttributes (142ms)
+			AfterProcessingInitializeOnLoad (11ms)
+		AwakeInstancesAfterBackupRestoration (3ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 2.58 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Curl error 3: URL rejected: Malformed input to a URL function
+Unloading 6387 unused Assets / (5.8 MB). Loaded Objects now: 7222.
+Memory consumption went from 314.5 MB to 308.7 MB.
+Total: 11.929000 ms (FindLiveObjects: 1.223900 ms CreateObjectMapping: 2.633200 ms MarkObjects: 5.328100 ms  DeleteObjects: 2.741300 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.55 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 7222.
+Memory consumption went from 307.5 MB to 304.9 MB.
+Total: 6.501600 ms (FindLiveObjects: 0.385000 ms CreateObjectMapping: 0.885700 ms MarkObjects: 4.822500 ms  DeleteObjects: 0.394200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:35:07.21686Z
+  Time since last request: 48442.70968529999664 seconds.
+  importAddress: GUID: a1b2c3d4e5f6478990abcdef12345678 - Path: Assets/Scenes/MainMenu.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a1b2c3d4e5f6478990abcdef12345678 - Path: Assets/Scenes/MainMenu.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a1b2c3d4e5f6478990abcdef12345678' -> (Import Result ID: '9e0f8617e8d598d06bbd5202ec91f124') in 0.086 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=42b35bf3c80271f2aba5d01f4a893ddf DependenciesID=4730bf792fb44fa75e35fbf00e4bfee0 StaticDependenciesID=1bbfe5d6c271e23bfe746fa86efa3da6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:35:07.3162678Z
+  Time since last request: 0.0006014 seconds.
+  importAddress: GUID: c4b5a6d7e8f940b2c3d4e5f6a7b8c9d0 - Path: Assets/Scripts/WinTrigger.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c4b5a6d7e8f940b2c3d4e5f6a7b8c9d0 - Path: Assets/Scripts/WinTrigger.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c4b5a6d7e8f940b2c3d4e5f6a7b8c9d0' -> (Import Result ID: '224d42987b29971f02b3ea6c17a0a7b6') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eea21ba09e07e1177852c8658d62814c DependenciesID=d5128217de0b622b3e29dd57fe0e571b StaticDependenciesID=dd9866403c6ce6f5eab8fc0fa24bbc24 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:35:07.3511933Z
+  Time since last request: 0.0004124 seconds.
+  importAddress: GUID: f7e8d9c0b1a243e5f6a7b8c9d0e1f2a3 - Path: Assets/Editor/GameMenuSetup.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f7e8d9c0b1a243e5f6a7b8c9d0e1f2a3 - Path: Assets/Editor/GameMenuSetup.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f7e8d9c0b1a243e5f6a7b8c9d0e1f2a3' -> (Import Result ID: '8ce26996df8a2eb3e70fd33a7871163e') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9a261513fea4bd7478c86685d40dbf6a DependenciesID=50ae4a2f91a9f22efac424ea5ae2a164 StaticDependenciesID=a3aa8303560ffafec666754c2a7b5201 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:35:07.3657641Z
+  Time since last request: 0.0004392 seconds.
+  importAddress: GUID: b3a4f5c6d7e849a1b2c3d4e5f6a7b8c9 - Path: Assets/Scripts/PauseMenu.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b3a4f5c6d7e849a1b2c3d4e5f6a7b8c9 - Path: Assets/Scripts/PauseMenu.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b3a4f5c6d7e849a1b2c3d4e5f6a7b8c9' -> (Import Result ID: 'f469e0dc9022d8859116ce3b97f35cb9') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=664b8d91c717a14e7b520a71c9cb0ea1 DependenciesID=0780b581b4ea2c13c5de457c691844f8 StaticDependenciesID=c15b4ed45230d35ece91e8120f00baa6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:35:07.3803591Z
+  Time since last request: 0.0004139 seconds.
+  importAddress: GUID: 4d9ba62154434a0468881f37f9789b47 - Path: Assets/Scripts/IdleHintPrompt.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4d9ba62154434a0468881f37f9789b47 - Path: Assets/Scripts/IdleHintPrompt.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4d9ba62154434a0468881f37f9789b47' -> (Import Result ID: 'b32a66c5e9162670546a19a3085f80f5') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b7404bd7acfcb40582e3ec4cd32ddfa3 DependenciesID=2d584039d3318367c540d116d7d6bd76 StaticDependenciesID=0c85738512b5e21931281e775ca597d5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:35:07.3947269Z
+  Time since last request: 0.0004671 seconds.
+  importAddress: GUID: b85d8195397c95c4ca3d729b9671b87e - Path: Assets/Scenes/MainScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b85d8195397c95c4ca3d729b9671b87e - Path: Assets/Scenes/MainScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b85d8195397c95c4ca3d729b9671b87e' -> (Import Result ID: '844177cf0e59ec1c2e57e92b26ceeb7e') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e9c65039bd5b357c1214f2cee8632bbf DependenciesID=84ff5d1307b7db68ea1372792d780cca StaticDependenciesID=b0a14a7a4c6eb8ebab09dc189baf259f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:35:07.4106298Z
+  Time since last request: 0.0004948 seconds.
+  importAddress: GUID: 48cad8723e6d7ae42ada4720ead3f0b6 - Path: Assets/Scripts/OllamaManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 48cad8723e6d7ae42ada4720ead3f0b6 - Path: Assets/Scripts/OllamaManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 48cad8723e6d7ae42ada4720ead3f0b6' -> (Import Result ID: 'cdff7fbf303ac75751008cdfd8dd5dc6') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9fc68bb25c2ebcd399ac667622accf58 DependenciesID=9d98d0467e1c0763add34bc7ab11ae83 StaticDependenciesID=5040432fa6435f6f1dead9d4ebafbb74 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:35:07.4245968Z
+  Time since last request: 0.0003394 seconds.
+  importAddress: GUID: e6d7c8b9a0f142d4e5f6a7b8c9d0e1f2 - Path: Assets/Editor - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e6d7c8b9a0f142d4e5f6a7b8c9d0e1f2 - Path: Assets/Editor - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e6d7c8b9a0f142d4e5f6a7b8c9d0e1f2' -> (Import Result ID: 'bae310a7302dc4fa62c62da5795ca576') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b290a244fd18aebab455f6739396bb1e DependenciesID=b4798753328079c0d3e3a454ef3433a3 StaticDependenciesID=7f4f7c0412f8c701cb4073c61c18a545 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:35:07.4409112Z
+  Time since last request: 0.0003278 seconds.
+  importAddress: GUID: b2c3d4e5f6a7489012345678abcdef90 - Path: Assets/Scenes/WinScreen.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b2c3d4e5f6a7489012345678abcdef90 - Path: Assets/Scenes/WinScreen.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b2c3d4e5f6a7489012345678abcdef90' -> (Import Result ID: 'b0f67ea105119ec0087fe1dbcd659b1d') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e896070d362409ee81c7c2e528870895 DependenciesID=daee325568d7717afeebc7710781754e StaticDependenciesID=78528c820b8aed53635d36a759e67e47 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:35:07.4573084Z
+  Time since last request: 0.0004174 seconds.
+  importAddress: GUID: d5c6b7a8e9f041c3d4e5f6a7b8c9d0e1 - Path: Assets/Scripts/SceneLoader.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d5c6b7a8e9f041c3d4e5f6a7b8c9d0e1 - Path: Assets/Scripts/SceneLoader.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d5c6b7a8e9f041c3d4e5f6a7b8c9d0e1' -> (Import Result ID: '8adaef57283a184289257f0f838f9f20') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ffa9d350ecec1310358a100b211784ce DependenciesID=6dcba7d26b508843db742920c33579ed StaticDependenciesID=c8cef5e9660f7390dcdee648ef587fd9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-GTQJ-GEUK-DTJ8-Y8UD-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 11270105338318-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Begin MonoManager ReloadAssembly
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\Nathan Hericourt\Desktop\Semester 1\GADS7331\GASD7331_POE_ST10094307\GADS7331_Part2_ST10094307_Final\GADS7331_Part2_ST10094307\GADS7331_Part2_ST10094307\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\TextMateSharp\TextMateSharpPlastic.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+
+Refreshing native plugins compatible for Editor in 2.50 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\Nathan Hericourt\Desktop\Semester 1\GADS7331\GASD7331_POE_ST10094307\GADS7331_Part2_ST10094307_Final\GADS7331_Part2_ST10094307\GADS7331_Part2_ST10094307\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\localization\plastic-gui.en.txt"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
+  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
+  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\ToolbarController.cs:441 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\UVCSToolbar.cs:12 
+   --- End of inner exception stack trace ---
+  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.783 seconds
+Domain Reload Profiling: 1503ms
+	BeginReloadAssembly (273ms)
+		DisableScriptedObjects (7ms)
+		CreateAndSetChildDomain (52ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (87ms)
+	LoadAllAssembliesAndSetupDomain (325ms)
+		LoadAssemblies (286ms)
+		AnalyzeDomain (21ms)
+			TypeCache.Refresh (9ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (784ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (113ms)
+			ProcessInitializeOnLoadAttributes (277ms)
+			ProcessInitializeOnLoadMethodAttributes (144ms)
+			AfterProcessingInitializeOnLoad (10ms)
+		AwakeInstancesAfterBackupRestoration (17ms)
+Refreshing native plugins compatible for Editor in 2.39 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6383 unused Assets / (5.5 MB). Loaded Objects now: 7236.
+Memory consumption went from 311.0 MB to 305.5 MB.
+Total: 11.420700 ms (FindLiveObjects: 0.755800 ms CreateObjectMapping: 2.735200 ms MarkObjects: 4.983800 ms  DeleteObjects: 2.945100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\Nathan Hericourt\Desktop\Semester 1\GADS7331\GASD7331_POE_ST10094307\GADS7331_Part2_ST10094307_Final\GADS7331_Part2_ST10094307\GADS7331_Part2_ST10094307\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\TextMateSharp\TextMateSharpPlastic.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+
+Refreshing native plugins compatible for Editor in 2.37 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\Nathan Hericourt\Desktop\Semester 1\GADS7331\GASD7331_POE_ST10094307\GADS7331_Part2_ST10094307_Final\GADS7331_Part2_ST10094307\GADS7331_Part2_ST10094307\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\localization\plastic-gui.en.txt"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
+  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
+  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\ToolbarController.cs:441 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\UVCSToolbar.cs:12 
+   --- End of inner exception stack trace ---
+  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.848 seconds
+Domain Reload Profiling: 1537ms
+	BeginReloadAssembly (264ms)
+		DisableScriptedObjects (8ms)
+		CreateAndSetChildDomain (49ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (76ms)
+	LoadAllAssembliesAndSetupDomain (314ms)
+		LoadAssemblies (262ms)
+		AnalyzeDomain (21ms)
+			TypeCache.Refresh (8ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (850ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (120ms)
+			ProcessInitializeOnLoadAttributes (313ms)
+			ProcessInitializeOnLoadMethodAttributes (155ms)
+			AfterProcessingInitializeOnLoad (11ms)
+		AwakeInstancesAfterBackupRestoration (22ms)
+Refreshing native plugins compatible for Editor in 2.71 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6383 unused Assets / (5.8 MB). Loaded Objects now: 7238.
+Memory consumption went from 313.4 MB to 307.6 MB.
+Total: 12.991200 ms (FindLiveObjects: 1.082800 ms CreateObjectMapping: 3.122800 ms MarkObjects: 5.436400 ms  DeleteObjects: 3.348000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-GTQJ-GEUK-DTJ8-Y8UD-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 11270105338318-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Begin MonoManager ReloadAssembly
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\Nathan Hericourt\Desktop\Semester 1\GADS7331\GASD7331_POE_ST10094307\GADS7331_Part2_ST10094307_Final\GADS7331_Part2_ST10094307\GADS7331_Part2_ST10094307\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\TextMateSharp\TextMateSharpPlastic.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+
+Refreshing native plugins compatible for Editor in 2.36 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\Nathan Hericourt\Desktop\Semester 1\GADS7331\GASD7331_POE_ST10094307\GADS7331_Part2_ST10094307_Final\GADS7331_Part2_ST10094307\GADS7331_Part2_ST10094307\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\localization\plastic-gui.en.txt"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
+  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
+  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\ToolbarController.cs:441 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\UVCSToolbar.cs:12 
+   --- End of inner exception stack trace ---
+  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.882 seconds
+Domain Reload Profiling: 1602ms
+	BeginReloadAssembly (268ms)
+		DisableScriptedObjects (8ms)
+		CreateAndSetChildDomain (50ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (31ms)
+	initialDomainReloadingComplete (90ms)
+	LoadAllAssembliesAndSetupDomain (318ms)
+		LoadAssemblies (258ms)
+		AnalyzeDomain (21ms)
+			TypeCache.Refresh (8ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (884ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (122ms)
+			ProcessInitializeOnLoadAttributes (311ms)
+			ProcessInitializeOnLoadMethodAttributes (176ms)
+			AfterProcessingInitializeOnLoad (11ms)
+		AwakeInstancesAfterBackupRestoration (24ms)
+Refreshing native plugins compatible for Editor in 3.46 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6383 unused Assets / (6.3 MB). Loaded Objects now: 7240.
+Memory consumption went from 315.9 MB to 309.6 MB.
+Total: 15.529900 ms (FindLiveObjects: 0.815700 ms CreateObjectMapping: 3.528100 ms MarkObjects: 7.140100 ms  DeleteObjects: 4.043800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:46:38.2092334Z
+  Time since last request: 690.73725860000002 seconds.
+  importAddress: GUID: 1228449cf94977a47b2ca3f5c96b4037 - Path: Assets/Documentation/Ollama-plan.md.txt - Importer: PreviewImporter
+Importing 'GUID: 1228449cf94977a47b2ca3f5c96b4037 - Path: Assets/Documentation/Ollama-plan.md.txt - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1228449cf94977a47b2ca3f5c96b4037' -> (Import Result ID: '5ba3ca74309d88d4a7a053695a130a1f') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e36b6b75d8e3fb899d5cafea01fbae55 DependenciesID=cb0431e6b30a1fe45c916afc831f92e3 StaticDependenciesID=b773369ba13c223b3449fe8eb5631f05 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:46:40.7608431Z
+  Time since last request: 2.5131202 seconds.
+  importAddress: GUID: 75f7fec5bc84d514d97734087c53cf27 - Path: Assets/Documentation/Prompts-used.md.txt - Importer: PreviewImporter
+Importing 'GUID: 75f7fec5bc84d514d97734087c53cf27 - Path: Assets/Documentation/Prompts-used.md.txt - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 75f7fec5bc84d514d97734087c53cf27' -> (Import Result ID: 'a219f94c745e62b282b64e12e2ed56a3') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e8f2dc50205e63afd4b355f98ca9420d DependenciesID=3ed9d9ac5a7520946df5f538490b8c68 StaticDependenciesID=a3da4f30f420ae6b14c944bb57b95f98 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:46:43.3170416Z
+  Time since last request: 2.5430244 seconds.
+  importAddress: GUID: 06bbaaf80faf29e41bcd78acab56b2e5 - Path: Assets/Documentation/Readme.md.txt - Importer: PreviewImporter
+Importing 'GUID: 06bbaaf80faf29e41bcd78acab56b2e5 - Path: Assets/Documentation/Readme.md.txt - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 06bbaaf80faf29e41bcd78acab56b2e5' -> (Import Result ID: '29757c8ecb8dba9cdd2c1f491c41f652') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=69cb5cb5a5999be242e1fb8078a2e75d DependenciesID=703265ec5f83f688b97005df8fc40070 StaticDependenciesID=8185e37d04f4cb86b235c01317a920bd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:46:45.6438532Z
+  Time since last request: 2.3143854 seconds.
+  importAddress: GUID: 8ca552f8b4a3bac4aabf5a1d18c00817 - Path: Assets/Documentation/Refinements-changes.md.txt - Importer: PreviewImporter
+Importing 'GUID: 8ca552f8b4a3bac4aabf5a1d18c00817 - Path: Assets/Documentation/Refinements-changes.md.txt - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8ca552f8b4a3bac4aabf5a1d18c00817' -> (Import Result ID: 'ba354cb28b0d6c25077f4d6bfc29147e') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8c33d90e1ad512c9bb9fab922870fe80 DependenciesID=4677b6725c32ce980ec6259c55af01d9 StaticDependenciesID=1818feb466977b361cd10ae5434fac15 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:46:46.7572242Z
+  Time since last request: 1.1012188 seconds.
+  importAddress: GUID: e81da8a12856d8645a9d260e6c0b7dfd - Path: Assets/Documentation/Setup.md.txt - Importer: PreviewImporter
+Importing 'GUID: e81da8a12856d8645a9d260e6c0b7dfd - Path: Assets/Documentation/Setup.md.txt - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e81da8a12856d8645a9d260e6c0b7dfd' -> (Import Result ID: '99c487474aa6ecb30107a669ba559f80') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=638a10bffbc7406e90737bbb7c68f318 DependenciesID=57dd3284debf0a15487c3c63e3df66db StaticDependenciesID=956010f68a1a7e625be6953b17d9d1ef 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:47:07.6017316Z
+  Time since last request: 20.8327134 seconds.
+  importAddress: GUID: e243d839614f89847bb89d59fe739b4f - Path: Assets/Documentation - Importer: PreviewImporter
+Importing 'GUID: e243d839614f89847bb89d59fe739b4f - Path: Assets/Documentation - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e243d839614f89847bb89d59fe739b4f' -> (Import Result ID: 'fab8d0a2f23f770d91d70e061476dc8b') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=118ecaa4ab349d54849a34857c2d884d DependenciesID=beae1ccf2bcbdfc0351c66afb3cd07e6 StaticDependenciesID=1ab5ccb16b5509a714ebbc238b28aa37 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.68 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 7241.
+Memory consumption went from 306.5 MB to 303.9 MB.
+Total: 7.523600 ms (FindLiveObjects: 0.399400 ms CreateObjectMapping: 0.990500 ms MarkObjects: 5.688900 ms  DeleteObjects: 0.443800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:47:22.2854085Z
+  Time since last request: 14.6702104 seconds.
+  importAddress: GUID: 22b349684f8368843a50bd90b64e8c11 - Path: Assets/Documentation/Part2_Documentation - Importer: PreviewImporter
+Importing 'GUID: 22b349684f8368843a50bd90b64e8c11 - Path: Assets/Documentation/Part2_Documentation - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 22b349684f8368843a50bd90b64e8c11' -> (Import Result ID: '159f118f31ac6e36f9791623c6052d1b') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cb9a722dac6188c4d6c3b1e2e87cc7af DependenciesID=d2ee64070166cff6efc368337b29a653 StaticDependenciesID=161a37ff959543fd751be071400fa31e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:47:23.0281899Z
+  Time since last request: 0.7302428 seconds.
+  importAddress: GUID: 22b349684f8368843a50bd90b64e8c11 - Path: Assets/Documentation/Part2_Documentation - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 22b349684f8368843a50bd90b64e8c11 - Path: Assets/Documentation/Part2_Documentation - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 22b349684f8368843a50bd90b64e8c11' -> (Import Result ID: '44f1e145b962e3c2a18ec047ad1c17cb') in 0.055 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ac14a0171f8b984e254559accc891b3 DependenciesID=f5ce47c0afc8423aa27f0cdce3bd4b21 StaticDependenciesID=daacab42fdf617e1007f4098ebd49f9d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:47:27.350847Z
+  Time since last request: 4.2566132 seconds.
+  importAddress: GUID: c7a4bb9a46d135a4cb0116160fd4f2f0 - Path: Assets/Documentation/Part2_Documentation/IntegrationReport_ST10094307.pdf - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c7a4bb9a46d135a4cb0116160fd4f2f0 - Path: Assets/Documentation/Part2_Documentation/IntegrationReport_ST10094307.pdf - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c7a4bb9a46d135a4cb0116160fd4f2f0' -> (Import Result ID: 'b67074d096b84176d5bfe564d1d6023d') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=94b285179fd87cc21096f6595757596a DependenciesID=0b1ac50a582baeeb648f419703073799 StaticDependenciesID=2426cd7d0e3a1b468ac4716f7e27883a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:47:28.8770209Z
+  Time since last request: 1.5004873 seconds.
+  importAddress: GUID: 1228449cf94977a47b2ca3f5c96b4037 - Path: Assets/Documentation/Part2_Documentation/Ollama-plan.md.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1228449cf94977a47b2ca3f5c96b4037 - Path: Assets/Documentation/Part2_Documentation/Ollama-plan.md.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1228449cf94977a47b2ca3f5c96b4037' -> (Import Result ID: 'b1d05f7a05b027252e1914d91d8738a3') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0626212b6b523d92390ed178692054d3 DependenciesID=1dfa5eb32f8918cb9facea86fbbe6268 StaticDependenciesID=96187a1a8ca128805a8670129c282999 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:47:30.2011228Z
+  Time since last request: 1.3085062 seconds.
+  importAddress: GUID: 75f7fec5bc84d514d97734087c53cf27 - Path: Assets/Documentation/Part2_Documentation/Prompts-used.md.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 75f7fec5bc84d514d97734087c53cf27 - Path: Assets/Documentation/Part2_Documentation/Prompts-used.md.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 75f7fec5bc84d514d97734087c53cf27' -> (Import Result ID: '875be8b0129e0ebfb6078253c6007154') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a4931d683e0406715b877e9cf35bc931 DependenciesID=dca18bc65151a85bb760f3b324b3e939 StaticDependenciesID=33efb08a41cb88e95026ec605c89fa23 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:47:31.3711648Z
+  Time since last request: 1.155225 seconds.
+  importAddress: GUID: 06bbaaf80faf29e41bcd78acab56b2e5 - Path: Assets/Documentation/Part2_Documentation/Readme.md.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 06bbaaf80faf29e41bcd78acab56b2e5 - Path: Assets/Documentation/Part2_Documentation/Readme.md.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 06bbaaf80faf29e41bcd78acab56b2e5' -> (Import Result ID: 'e83d24d4cb2e14227744f1440345c15c') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bd5e4bf68c600336c60ead35a75e86f0 DependenciesID=d639c1556797599ce7a4458329f71fd2 StaticDependenciesID=6f7a3492231f4f53218395b1c482075b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:47:32.6394364Z
+  Time since last request: 1.2522444 seconds.
+  importAddress: GUID: 8ca552f8b4a3bac4aabf5a1d18c00817 - Path: Assets/Documentation/Part2_Documentation/Refinements-changes.md.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8ca552f8b4a3bac4aabf5a1d18c00817 - Path: Assets/Documentation/Part2_Documentation/Refinements-changes.md.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8ca552f8b4a3bac4aabf5a1d18c00817' -> (Import Result ID: '13fc745fa9f0cb4c3c2c575040897fef') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ea78ef40537d78c8d69ff68bb37e8b1f DependenciesID=1c811c79dc7496e15a6598575f958c63 StaticDependenciesID=b7dca1801e53a0064583a40ce9c0dea7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:47:34.2947061Z
+  Time since last request: 1.6401132 seconds.
+  importAddress: GUID: e81da8a12856d8645a9d260e6c0b7dfd - Path: Assets/Documentation/Part2_Documentation/Setup.md.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e81da8a12856d8645a9d260e6c0b7dfd - Path: Assets/Documentation/Part2_Documentation/Setup.md.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e81da8a12856d8645a9d260e6c0b7dfd' -> (Import Result ID: '796a09d912216732d87945739f2d6389') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6a58548c40d73e031f74fe4d423295a7 DependenciesID=4efc89813a7755bb0a7b34b128b011cc StaticDependenciesID=8fef24164c6c63a71d94a8c719d181c3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:47:56.1054573Z
+  Time since last request: 21.7862841 seconds.
+  importAddress: GUID: 99879437af0bcf64b84fdf9cef117358 - Path: Assets/Documentation/POE_Documentation - Importer: PreviewImporter
+Importing 'GUID: 99879437af0bcf64b84fdf9cef117358 - Path: Assets/Documentation/POE_Documentation - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 99879437af0bcf64b84fdf9cef117358' -> (Import Result ID: 'aca7092d8dfafe5c35cf2ee36c9fd9fa') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=34fbb693ee4d05e3d4b33a3b8de15102 DependenciesID=c6a521b343728ade9912e09643887e64 StaticDependenciesID=287cbc18fe4d41f90e0b253b19435e75 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:47:57.0680976Z
+  Time since last request: 0.9484816 seconds.
+  importAddress: GUID: 99879437af0bcf64b84fdf9cef117358 - Path: Assets/Documentation/POE_Documentation - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 99879437af0bcf64b84fdf9cef117358 - Path: Assets/Documentation/POE_Documentation - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 99879437af0bcf64b84fdf9cef117358' -> (Import Result ID: 'eef0c46c1c0c2916936137ee8d1b7fe4') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=40b249869834ac7a4c4a6d3eb207f9c9 DependenciesID=90186039c5ec143c57270e12027f74ad StaticDependenciesID=4da735e15a24078f47d5ef42950ca9f0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:48:33.053992Z
+  Time since last request: 35.9690185 seconds.
+  importAddress: GUID: 00281b571d1f49d448988868de5359f7 - Path: Assets/Documentation/POE_Documentation/EvidenceofAttendance.jpeg - Importer: PreviewImporter
+Importing 'GUID: 00281b571d1f49d448988868de5359f7 - Path: Assets/Documentation/POE_Documentation/EvidenceofAttendance.jpeg - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 00281b571d1f49d448988868de5359f7' -> (Import Result ID: '69d47465399a350aee3a32c3051c8bdf') in 0.057 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=62c812ecd1d0fae639570a125b9d41ee DependenciesID=63228e546d779cd530ef8e77ff616012 StaticDependenciesID=fd58fae0a90de0deb3dd6fcf054466e3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T10:48:34.0460374Z
+  Time since last request: 0.9218098 seconds.
+  importAddress: GUID: 00281b571d1f49d448988868de5359f7 - Path: Assets/Documentation/POE_Documentation/EvidenceofAttendance.jpeg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 00281b571d1f49d448988868de5359f7 - Path: Assets/Documentation/POE_Documentation/EvidenceofAttendance.jpeg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 00281b571d1f49d448988868de5359f7' -> (Import Result ID: '478d8d9b8b61c3c11857be5a98974184') in 0.061 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=840d26d58efb469f5700e834dce9e2f4 DependenciesID=2649445359462219d5fc1012d1a1588b StaticDependenciesID=5e13a172f3bca3ad32a0a9ec4cd42e64 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-GTQJ-GEUK-DTJ8-Y8UD-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 11270105338318-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Begin MonoManager ReloadAssembly
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\Nathan Hericourt\Desktop\Semester 1\GADS7331\GASD7331_POE_ST10094307\GADS7331_Part2_ST10094307_Final\GADS7331_Part2_ST10094307\GADS7331_Part2_ST10094307\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\TextMateSharp\TextMateSharpPlastic.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+
+Refreshing native plugins compatible for Editor in 2.43 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\Nathan Hericourt\Desktop\Semester 1\GADS7331\GASD7331_POE_ST10094307\GADS7331_Part2_ST10094307_Final\GADS7331_Part2_ST10094307\GADS7331_Part2_ST10094307\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\localization\plastic-gui.en.txt"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
+  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
+  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\ToolbarController.cs:441 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\UVCSToolbar.cs:12 
+   --- End of inner exception stack trace ---
+  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.927 seconds
+Domain Reload Profiling: 1961ms
+	BeginReloadAssembly (264ms)
+		DisableScriptedObjects (7ms)
+		CreateAndSetChildDomain (51ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (83ms)
+	LoadAllAssembliesAndSetupDomain (652ms)
+		LoadAssemblies (262ms)
+		AnalyzeDomain (351ms)
+			TypeCache.Refresh (13ms)
+			BuildScriptInfoCaches (327ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (929ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (139ms)
+			ProcessInitializeOnLoadAttributes (334ms)
+			ProcessInitializeOnLoadMethodAttributes (161ms)
+			AfterProcessingInitializeOnLoad (13ms)
+		AwakeInstancesAfterBackupRestoration (22ms)
+Refreshing native plugins compatible for Editor in 2.52 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6383 unused Assets / (5.3 MB). Loaded Objects now: 7245.
+Memory consumption went from 318.8 MB to 313.5 MB.
+Total: 11.209600 ms (FindLiveObjects: 0.888300 ms CreateObjectMapping: 2.851500 ms MarkObjects: 4.624300 ms  DeleteObjects: 2.844800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T11:00:11.0832903Z
+  Time since last request: 696.96444359999998 seconds.
+  importAddress: GUID: 48cad8723e6d7ae42ada4720ead3f0b6 - Path: Assets/Scripts/OllamaManager.cs - Importer: PreviewImporter
+Importing 'GUID: 48cad8723e6d7ae42ada4720ead3f0b6 - Path: Assets/Scripts/OllamaManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 48cad8723e6d7ae42ada4720ead3f0b6' -> (Import Result ID: '57661da6a3ab40ee7e0bce4042cd9e45') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=76c9391249913a1fd4d93f6d78eb3fb5 DependenciesID=b866ac153160d2345619915e7b4dca6b StaticDependenciesID=070228707c846fa5a69f570eedad1edf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-GTQJ-GEUK-DTJ8-Y8UD-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 11270105338318-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Begin MonoManager ReloadAssembly
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\Nathan Hericourt\Desktop\Semester 1\GADS7331\GASD7331_POE_ST10094307\GADS7331_Part2_ST10094307_Final\GADS7331_Part2_ST10094307\GADS7331_Part2_ST10094307\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\TextMateSharp\TextMateSharpPlastic.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+
+Refreshing native plugins compatible for Editor in 2.50 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\Nathan Hericourt\Desktop\Semester 1\GADS7331\GASD7331_POE_ST10094307\GADS7331_Part2_ST10094307_Final\GADS7331_Part2_ST10094307\GADS7331_Part2_ST10094307\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\localization\plastic-gui.en.txt"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
+  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
+  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\ToolbarController.cs:441 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\UVCSToolbar.cs:12 
+   --- End of inner exception stack trace ---
+  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.781 seconds
+Domain Reload Profiling: 1862ms
+	BeginReloadAssembly (303ms)
+		DisableScriptedObjects (10ms)
+		CreateAndSetChildDomain (52ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (27ms)
+	initialDomainReloadingComplete (83ms)
+	LoadAllAssembliesAndSetupDomain (653ms)
+		LoadAssemblies (288ms)
+		AnalyzeDomain (358ms)
+			TypeCache.Refresh (13ms)
+			BuildScriptInfoCaches (335ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (783ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (115ms)
+			ProcessInitializeOnLoadAttributes (266ms)
+			ProcessInitializeOnLoadMethodAttributes (139ms)
+			AfterProcessingInitializeOnLoad (11ms)
+		AwakeInstancesAfterBackupRestoration (19ms)
+Refreshing native plugins compatible for Editor in 2.47 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6383 unused Assets / (5.2 MB). Loaded Objects now: 7247.
+Memory consumption went from 322.8 MB to 317.5 MB.
+Total: 11.044600 ms (FindLiveObjects: 0.758300 ms CreateObjectMapping: 2.515900 ms MarkObjects: 5.190200 ms  DeleteObjects: 2.579300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T11:08:20.6420392Z
+  Time since last request: 489.54545730000001 seconds.
+  importAddress: GUID: 48cad8723e6d7ae42ada4720ead3f0b6 - Path: Assets/Scripts/OllamaManager.cs - Importer: PreviewImporter
+Importing 'GUID: 48cad8723e6d7ae42ada4720ead3f0b6 - Path: Assets/Scripts/OllamaManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 48cad8723e6d7ae42ada4720ead3f0b6' -> (Import Result ID: 'a3c6c13e947a2e1d48230e119c377708') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=76c9391249913a1fd4d93f6d78eb3fb5 DependenciesID=d82c1093fac76043b17948ca89c46822 StaticDependenciesID=4fdfb28638d6bad4e2d1ec2b9edc0915 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\Nathan Hericourt\Desktop\Semester 1\GADS7331\GASD7331_POE_ST10094307\GADS7331_Part2_ST10094307_Final\GADS7331_Part2_ST10094307\GADS7331_Part2_ST10094307\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\TextMateSharp\TextMateSharpPlastic.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+
+Refreshing native plugins compatible for Editor in 2.44 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\Nathan Hericourt\Desktop\Semester 1\GADS7331\GASD7331_POE_ST10094307\GADS7331_Part2_ST10094307_Final\GADS7331_Part2_ST10094307\GADS7331_Part2_ST10094307\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\localization\plastic-gui.en.txt"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
+  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
+  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\ToolbarController.cs:441 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\UVCSToolbar.cs:12 
+   --- End of inner exception stack trace ---
+  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.855 seconds
+Domain Reload Profiling: 1595ms
+	BeginReloadAssembly (285ms)
+		DisableScriptedObjects (10ms)
+		CreateAndSetChildDomain (58ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (79ms)
+	LoadAllAssembliesAndSetupDomain (342ms)
+		LoadAssemblies (281ms)
+		AnalyzeDomain (27ms)
+			TypeCache.Refresh (9ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (857ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (116ms)
+			ProcessInitializeOnLoadAttributes (306ms)
+			ProcessInitializeOnLoadMethodAttributes (167ms)
+			AfterProcessingInitializeOnLoad (13ms)
+		AwakeInstancesAfterBackupRestoration (23ms)
+Refreshing native plugins compatible for Editor in 2.52 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6383 unused Assets / (5.2 MB). Loaded Objects now: 7249.
+Memory consumption went from 323.0 MB to 317.8 MB.
+Total: 11.132700 ms (FindLiveObjects: 0.750800 ms CreateObjectMapping: 2.676100 ms MarkObjects: 5.205600 ms  DeleteObjects: 2.499200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.56 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 7249.
+Memory consumption went from 320.9 MB to 318.3 MB.
+Total: 7.530100 ms (FindLiveObjects: 0.423900 ms CreateObjectMapping: 0.908100 ms MarkObjects: 5.774800 ms  DeleteObjects: 0.422200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T11:50:11.587502Z
+  Time since last request: 2510.93311089999997 seconds.
+  importAddress: GUID: bc910f12c911b7948af60052cd59bc1d - Path: Assets/Documentation/POE_Documentation/critical-feedback.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: bc910f12c911b7948af60052cd59bc1d - Path: Assets/Documentation/POE_Documentation/critical-feedback.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: bc910f12c911b7948af60052cd59bc1d' -> (Import Result ID: '62edd910df1d4b98f87b15a16174a6c2') in 0.073 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ca35eaa620652dc9410db4d138c3ce58 DependenciesID=6fc39ee49f6d6deebefd5bec9b79a5db StaticDependenciesID=a8f4593e92e287ebec2c734ce01d4f6a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T11:50:11.6747935Z
+  Time since last request: 0.0014688 seconds.
+  importAddress: GUID: f32483c54f4209b4ca5aceed60cb787b - Path: Assets/Documentation/POE_Documentation/readme.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f32483c54f4209b4ca5aceed60cb787b - Path: Assets/Documentation/POE_Documentation/readme.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f32483c54f4209b4ca5aceed60cb787b' -> (Import Result ID: 'd5e8d56d2601454f138e39008ad98b29') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a994dd42c48c119d29030dc841ad4d66 DependenciesID=1a530ce183848bd1d77cd33d39b33f8e StaticDependenciesID=2ae3afbca444dd8027678bae1cac36fb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T11:50:11.7000894Z
+  Time since last request: 0.0063106 seconds.
+  importAddress: GUID: 2678116c8fc04784184d9f8375416e0b - Path: Assets/Documentation/POE_Documentation/refinements-changes.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2678116c8fc04784184d9f8375416e0b - Path: Assets/Documentation/POE_Documentation/refinements-changes.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2678116c8fc04784184d9f8375416e0b' -> (Import Result ID: 'ab8ef57250b32f719fe3c80718675b7c') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=481fb7373881ea535731b73a2462b913 DependenciesID=520de61cdb3f7ac12b20551ed358dd34 StaticDependenciesID=d63a81a7ecb70511a42068d3c8153dd1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T11:50:11.7160207Z
+  Time since last request: 0.001032 seconds.
+  importAddress: GUID: b85d8195397c95c4ca3d729b9671b87e - Path: Assets/Scenes/MainScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b85d8195397c95c4ca3d729b9671b87e - Path: Assets/Scenes/MainScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b85d8195397c95c4ca3d729b9671b87e' -> (Import Result ID: 'c3f53923b8d9253674e184cdf9bfc144') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=67f0ffdc59903acdd2d7c8eb61cd1b26 DependenciesID=1f41967b46708b592b9efc16c2be6b33 StaticDependenciesID=47fc9cce409285c149ccccca36109c3d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T11:50:11.7350343Z
+  Time since last request: 0.0006342 seconds.
+  importAddress: GUID: 48cad8723e6d7ae42ada4720ead3f0b6 - Path: Assets/Scripts/OllamaManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 48cad8723e6d7ae42ada4720ead3f0b6 - Path: Assets/Scripts/OllamaManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 48cad8723e6d7ae42ada4720ead3f0b6' -> (Import Result ID: '5e6db7bbddb6e7c0eb95be2fada1b8eb') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a0342c26a5ceee883219ccd16e680928 DependenciesID=d5faed4e52b7440b861ec172bf80b8a5 StaticDependenciesID=1a9f23bba92a5c3160797cdc58d9ce52 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T11:50:11.7666312Z
+  Time since last request: 0.0004724 seconds.
+  importAddress: GUID: 77041c1207062634b8b7d5a32bca52a1 - Path: Assets/Documentation/POE_Documentation/final-reflection-report.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 77041c1207062634b8b7d5a32bca52a1 - Path: Assets/Documentation/POE_Documentation/final-reflection-report.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 77041c1207062634b8b7d5a32bca52a1' -> (Import Result ID: '7cc1e01107440547e32b72b753214729') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3ea8f25bd1c98b5ae574ed9b3f732be4 DependenciesID=4a1f96d3b62f7dcabaadf6fd9b731289 StaticDependenciesID=5d65aa293c190a54caf1815a504190c6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-06-19T11:50:11.7846401Z
+  Time since last request: 0.0017731 seconds.
+  importAddress: GUID: ed2b206add7d5414ea8ac1c8f117e320 - Path: Assets/Documentation/POE_Documentation/feedback-summary.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ed2b206add7d5414ea8ac1c8f117e320 - Path: Assets/Documentation/POE_Documentation/feedback-summary.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ed2b206add7d5414ea8ac1c8f117e320' -> (Import Result ID: '0cc05b0aa1cb1fc7c8b7e41f08c8ec59') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3e793b6d3af9e1fbd0a9db4c47b6d21b DependenciesID=495b84472446037364e9a5ad78e2c294 StaticDependenciesID=e9c8524ce9451b01444b07495f15eaa8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-GTQJ-GEUK-DTJ8-Y8UD-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 11270105338318-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Begin MonoManager ReloadAssembly
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\Nathan Hericourt\Desktop\Semester 1\GADS7331\GASD7331_POE_ST10094307\GADS7331_Part2_ST10094307_Final\GADS7331_Part2_ST10094307\GADS7331_Part2_ST10094307\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\TextMateSharp\TextMateSharpPlastic.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+
+Refreshing native plugins compatible for Editor in 2.36 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\Nathan Hericourt\Desktop\Semester 1\GADS7331\GASD7331_POE_ST10094307\GADS7331_Part2_ST10094307_Final\GADS7331_Part2_ST10094307\GADS7331_Part2_ST10094307\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\localization\plastic-gui.en.txt"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
+  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
+  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\ToolbarController.cs:441 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UVCSToolbar\UVCSToolbar.cs:12 
+   --- End of inner exception stack trace ---
+  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.866 seconds
+Domain Reload Profiling: 1597ms
+	BeginReloadAssembly (291ms)
+		DisableScriptedObjects (7ms)
+		CreateAndSetChildDomain (54ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (82ms)
+	LoadAllAssembliesAndSetupDomain (324ms)
+		LoadAssemblies (287ms)
+		AnalyzeDomain (21ms)
+			TypeCache.Refresh (8ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (868ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (121ms)
+			ProcessInitializeOnLoadAttributes (301ms)
+			ProcessInitializeOnLoadMethodAttributes (162ms)
+			AfterProcessingInitializeOnLoad (12ms)
+		AwakeInstancesAfterBackupRestoration (21ms)
+Refreshing native plugins compatible for Editor in 2.89 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6383 unused Assets / (5.4 MB). Loaded Objects now: 7251.
+Memory consumption went from 320.6 MB to 315.2 MB.
+Total: 13.759900 ms (FindLiveObjects: 1.003700 ms CreateObjectMapping: 3.488500 ms MarkObjects: 5.999600 ms  DeleteObjects: 3.266900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-GTQJ-GEUK-DTJ8-Y8UD-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 11270105338318-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Begin MonoManager ReloadAssembly
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\Nathan Hericourt\Desktop\Semester 1\GADS7331\GASD7331_POE_ST10094307\GADS7331_Part2_ST10094307_Final\GADS7331_Part2_ST10094307\GADS7331_Part2_ST10094307\Library\PackageCache\com.unity.visualscripting@8bed5ad90189\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <cd9a5dfa62e34daeb7c2d29ef5f4929b>:0 
+
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.857 seconds
+Domain Reload Profiling: 2066ms
+	BeginReloadAssembly (320ms)
+		DisableScriptedObjects (8ms)
+		CreateAndSetChildDomain (64ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (32ms)
+	initialDomainReloadingComplete (92ms)
+	LoadAllAssembliesAndSetupDomain (750ms)
+		LoadAssemblies (313ms)
+		AnalyzeDomain (408ms)
+			TypeCache.Refresh (171ms)
+				TypeCache.ScanAssembly (156ms)
+			BuildScriptInfoCaches (226ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (859ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (137ms)
+			ProcessInitializeOnLoadAttributes (237ms)
+			ProcessInitializeOnLoadMethodAttributes (180ms)
+			AfterProcessingInitializeOnLoad (15ms)
+		AwakeInstancesAfterBackupRestoration (28ms)
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5631 unused Assets / (5.5 MB). Loaded Objects now: 6516.
+Memory consumption went from 304.2 MB to 298.7 MB.
+Total: 11.181100 ms (FindLiveObjects: 0.719400 ms CreateObjectMapping: 2.262200 ms MarkObjects: 5.084000 ms  DeleteObjects: 3.114600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Editor is closing down
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

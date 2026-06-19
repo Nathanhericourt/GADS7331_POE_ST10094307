@@ -1,0 +1,42 @@
+Refinements-changes.md
+Refinements and Changes
+Initial Concept
+The original concept was a very small AI dialogue prototype.
+After planning, the scope was expanded into a puzzle room using AI-generated hints.
+
+Model Change
+The project initially considered TinyLlama.
+After testing and research, phi3:mini was selected because it produced higher quality dialogue and followed prompts more consistently.
+
+Puzzle Scope Reduction
+The original design idea involved several puzzle mechanics.
+This was reduced to:
+2 puzzle cubes,
+2 pressure plates,
+And 1 locked door.
+This decision kept the project achievable within the available timeframe.
+
+Input System Issue
+During development, Unity generated an input system conflict because the project was using the newer Input System package.
+The issue was solved by changing Active Input Handling to:
+Both
+Inside Project Settings.
+
+Movement System Revision
+The Rigidbody MovePosition approach created compatibility problems.
+The movement system was simplified to use transform.position movement instead.
+This improved reliability and reduced debugging time.
+
+Dialogue Improvements
+Initial dialogue responses were too generic.
+Additional context and atmospheric wording were added to prompts to improve immersion.
+
+Trigger Placement Change
+The AI trigger was originally placed near the center of the room.
+It was later moved closer to the puzzle area to create a more logical interaction flow.
+
+UI Refinements
+The dialogue UI was adjusted to:
+Use larger text,
+Remain visible during gameplay,
+And improve readability.

@@ -1,0 +1,89 @@
+Ollama-plan.md
+Ollama Integration Plan
+Project Goal
+The goal for this prototype was to integrate a local large language model into Unity to create an AI-powered hint system for a game.
+The project focuses more on the technical integration of AI rather than creating a large fleshed out game.
+
+Why a Local LLM Was Chosen
+A locally hosted model was chosen instead of a cloud-based API because:
+It works offline,
+There are no API costs,
+It provides more control over prompts,
+And it avoids internet dependency during gameplay.
+This also allowed the project to demonstrate local inference directly inside Unity.
+
+Chosen Model
+The selected model was:
+Phi3:mini
+Why phi3:mini Was Selected
+Initially TinyLlama was considered, however testing showed that:
+Responses were repetitive,
+Prompts were followed inconsistently,
+And output quality was lower.
+
+Phi3:mini was selected because:
+It is lightweight,
+Has relatively fast local inference,
+Works well on mid-range hardware,
+And provides better dialogue generation.
+
+Gameplay Integration
+The player enters a puzzle room where cubes must be pushed onto pressure plates to open a locked door.
+If the player becomes stuck, they can enter a designated trigger zone.
+When the trigger is activated:
+1.Unity sends a prompt to Ollama.
+2.Ollama processes the prompt locally.
+3.A generated hint is returned.
+4.The response is displayed through the dialogue UI.
+
+Technical Workflow
+Player Trigger
+|
+Unity Trigger Script
+|
+OllamaManager.cs
+|
+HTTP POST Request
+|
+Localhost:11434/api/generate
+|
+Phi3:mini
+|
+Generated Response
+|
+Dialogue UI
+
+Prompt Structure
+The project used prompt engineering to maintain a consistent tone and to prevent the AI from directly solving the puzzle.
+Example prompt:
+You are a mysterious AI guide helping the player solve a puzzle in a dark fantasy room. The player must place heavy cubes onto pressure plates to open a locked door. Give a short atmospheric hint without directly revealing the solution.
+Risks and Limitations
+Some risks identified during development included:
+Slow inference on weaker hardware,
+Hallucinated responses,
+Repeated dialogue,
+And inconsistent response formatting.
+Another issue was that local models are slower than cloud APIs, resulting in several seconds of latency before responses appear.
+
+Fallback Plan
+If local inference failed:
+The project architecture would still demonstrate correct integration,
+API communication scripts would still function,
+And placeholder responses could temporarily replace AI-generated text.
+
+Comparison Between Local and Cloud Models
+Local LLM Advantages
+Offline functionality,
+No subscription cost,
+Greater privacy,
+Full prompt control.
+
+Cloud LLM Advantages
+Faster responses,
+Larger and more powerful models,
+More accurate outputs.
+
+Local LLM Disadvantages
+Slower generation,
+Hardware limitations,
+Lower model quality compared to large cloud systems.
